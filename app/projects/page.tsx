@@ -1,35 +1,39 @@
 import projectsData from '@/data/projectsData'
-import Card from '@/components/Card'
 import { genPageMetadata } from 'app/seo'
 
-export const metadata = genPageMetadata({ title: 'Projects' })
+export const metadata = genPageMetadata({
+  title: 'Projects',
+  description: 'Research software and digital workflow tools by Mad Sapri Tumiran.',
+})
 
-export default function Projects() {
+export default function ProjectsPage() {
   return (
-    <>
-      <div className="divide-y divide-gray-200 dark:divide-gray-700">
-        <div className="space-y-2 pt-6 pb-8 md:space-y-5">
-          <h1 className="text-3xl leading-9 font-extrabold tracking-tight text-gray-900 sm:text-4xl sm:leading-10 md:text-6xl md:leading-14 dark:text-gray-100">
-            Projects
-          </h1>
-          <p className="text-lg leading-7 text-gray-500 dark:text-gray-400">
-            Showcase your projects with a hero image (16 x 9)
-          </p>
-        </div>
-        <div className="container py-12">
-          <div className="-m-4 flex flex-wrap">
-            {projectsData.map((d) => (
-              <Card
-                key={d.title}
-                title={d.title}
-                description={d.description}
-                imgSrc={d.imgSrc}
-                href={d.href}
-              />
-            ))}
-          </div>
-        </div>
-      </div>
-    </>
+    <div className="space-y-10 py-10 md:py-14">
+      <header className="space-y-4">
+        <h1 className="text-4xl font-semibold tracking-tight text-gray-900 dark:text-gray-100">
+          Projects
+        </h1>
+        <p className="max-w-3xl text-base leading-8 text-gray-600 dark:text-gray-400">
+          Focused tools built to support rigorous research design, evidence organization, and
+          efficient writing workflows.
+        </p>
+      </header>
+
+      <section className="grid gap-5 md:grid-cols-2">
+        {projectsData.map((project) => (
+          <article
+            key={project.title}
+            className="rounded-lg border border-gray-200 p-6 dark:border-gray-800"
+          >
+            <h2 className="text-xl font-semibold text-gray-900 dark:text-gray-100">
+              {project.title}
+            </h2>
+            <p className="mt-3 text-sm leading-7 text-gray-600 dark:text-gray-400">
+              {project.description}
+            </p>
+          </article>
+        ))}
+      </section>
+    </div>
   )
 }

@@ -1,35 +1,27 @@
-import Link from './Link'
 import siteMetadata from '@/data/siteMetadata'
-import SocialIcon from '@/components/social-icons'
+import Link from './Link'
 
 export default function Footer() {
   return (
     <footer>
-      <div className="mt-16 flex flex-col items-center">
-        <div className="mb-3 flex space-x-4">
-          <SocialIcon kind="mail" href={`mailto:${siteMetadata.email}`} size={6} />
-          <SocialIcon kind="github" href={siteMetadata.github} size={6} />
-          <SocialIcon kind="facebook" href={siteMetadata.facebook} size={6} />
-          <SocialIcon kind="youtube" href={siteMetadata.youtube} size={6} />
-          <SocialIcon kind="linkedin" href={siteMetadata.linkedin} size={6} />
-          <SocialIcon kind="twitter" href={siteMetadata.twitter} size={6} />
-          <SocialIcon kind="bluesky" href={siteMetadata.bluesky} size={6} />
-          <SocialIcon kind="x" href={siteMetadata.x} size={6} />
-          <SocialIcon kind="instagram" href={siteMetadata.instagram} size={6} />
-          <SocialIcon kind="threads" href={siteMetadata.threads} size={6} />
-          <SocialIcon kind="medium" href={siteMetadata.medium} size={6} />
+      <div className="mt-20 border-t border-gray-200 pt-8 pb-12 dark:border-gray-800">
+        <div className="space-y-1 text-center text-sm text-gray-600 dark:text-gray-400">
+          <p className="font-medium text-gray-800 dark:text-gray-200">Mad Sapri Tumiran</p>
+          <p>Pharmacist · Counsellor · PhD Candidate (UiTM)</p>
+          <p>Ministry of Health Malaysia</p>
+          <p>
+            <Link href="mailto:saprimad@moh.gov.my">saprimad@moh.gov.my</Link>
+          </p>
+          <p>
+            <Link href="mailto:2024254984@student.uitm.edu.my">2024254984@student.uitm.edu.my</Link>
+          </p>
+          <p>019-6134573</p>
+          <p className="pt-2">© {new Date().getFullYear()} Mad Sapri Tumiran</p>
         </div>
-        <div className="mb-2 flex space-x-2 text-sm text-gray-500 dark:text-gray-400">
-          <div>{siteMetadata.author}</div>
-          <div>{` • `}</div>
-          <div>{`© ${new Date().getFullYear()}`}</div>
-          <div>{` • `}</div>
-          <Link href="/">{siteMetadata.title}</Link>
-        </div>
-        <div className="mb-8 text-sm text-gray-500 dark:text-gray-400">
-          <Link href="https://github.com/timlrx/tailwind-nextjs-starter-blog">
-            Tailwind Nextjs Theme
-          </Link>
+        <div className="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">
+          <Link href={siteMetadata.github || 'https://github.com'}>GitHub</Link>
+          <span className="px-2">·</span>
+          <Link href={siteMetadata.linkedin || 'https://www.linkedin.com'}>LinkedIn</Link>
         </div>
       </div>
     </footer>
