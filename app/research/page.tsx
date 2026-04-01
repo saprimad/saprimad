@@ -3,29 +3,29 @@ import { genPageMetadata } from 'app/seo'
 export const metadata = genPageMetadata({
   title: 'Research',
   description:
-    'Research directions in cannabis policy, social acceptance, netnography, and mixed-methods studies.',
+    'Research themes in pharmacy practice, substance use, cannabis policy, and digital methods.',
 })
 
-const themes = [
+const researchThemes = [
   {
-    title: 'Cannabis Policy and Practice',
+    title: 'Pharmacy Practice & Substance Use',
     description:
-      'Examining how policy frameworks influence professional pharmacy practice, public understanding, and health communication.',
+      'Practice-grounded inquiry into responsible care pathways, community health implications, and policy implementation realities.',
   },
   {
-    title: 'Social Acceptance',
+    title: 'Cannabis Policy & Social Acceptance',
     description:
-      'Studying how individuals and communities interpret, discuss, and accept policy and health interventions across varied contexts.',
+      'Exploring legal and social dynamics surrounding cannabis discourse, including acceptance, risk communication, and health framing.',
   },
   {
-    title: 'Netnography',
+    title: 'Netnography & Digital Communities',
     description:
-      'Using digital ethnographic approaches to understand health-related narratives and interactions in online communities.',
+      'Applying netnographic methods to understand digital conversations, lived narratives, and behavioral patterns relevant to health topics.',
   },
   {
-    title: 'Mixed Methods',
+    title: 'Mixed Methods & Research Innovation',
     description:
-      'Integrating qualitative and quantitative evidence for richer insights and more robust translational recommendations.',
+      'Combining qualitative and quantitative approaches with reproducible digital workflows to improve research quality and practical relevance.',
   },
 ]
 
@@ -37,23 +37,20 @@ export default function ResearchPage() {
           Research
         </h1>
         <p className="max-w-3xl text-base leading-8 text-gray-600 dark:text-gray-400">
-          The research agenda centers on policy-relevant pharmacy practice topics and socially
-          grounded inquiry. The goal is to build reliable evidence that can support practice,
-          collaboration, and informed public dialogue.
+          Research focuses on pharmacy practice and policy-sensitive issues that affect professional
+          care, social perception, and informed public understanding.
         </p>
       </header>
 
       <section className="grid gap-5 md:grid-cols-2">
-        {themes.map((theme) => (
+        {researchThemes.map((item) => (
           <article
-            key={theme.title}
+            key={item.title}
             className="rounded-lg border border-gray-200 p-6 dark:border-gray-800"
           >
-            <h2 className="text-xl font-semibold text-gray-900 dark:text-gray-100">
-              {theme.title}
-            </h2>
+            <h2 className="text-xl font-semibold text-gray-900 dark:text-gray-100">{item.title}</h2>
             <p className="mt-3 text-sm leading-7 text-gray-600 dark:text-gray-400">
-              {theme.description}
+              {item.description}
             </p>
           </article>
         ))}

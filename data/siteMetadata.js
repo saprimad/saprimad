@@ -1,19 +1,19 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Mad Sapri Tumiran',
+  title: 'Mad Sapri Tumiran | Academic & Professional Profile',
   author: 'Mad Sapri Tumiran',
   headerTitle: 'Mad Sapri Tumiran',
   description:
-    'Pharmacist, PhD Candidate in Pharmacy Practice, and researcher focused on cannabis policy, social acceptance, netnography, and mixed-methods research.',
+    'Pharmacist, Counsellor, and PhD Candidate at Universiti Teknologi MARA (UiTM), Ministry of Health Malaysia. Research focus includes pharmacy practice, substance use, cannabis policy, social acceptance, netnography, and digital research methods.',
   language: 'en-us',
   theme: 'system',
   siteUrl: 'https://madsapritumiran.com',
   siteRepo: '',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
-  email: 'contact@madsapritumiran.com',
-  linkedin: 'https://www.linkedin.com',
+  email: 'saprimad@moh.gov.my',
   github: 'https://github.com',
+  linkedin: 'https://www.linkedin.com',
   locale: 'en-US',
   stickyNav: true,
   analytics: {

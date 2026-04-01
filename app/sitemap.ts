@@ -6,7 +6,7 @@ export const dynamic = 'force-static'
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = siteMetadata.siteUrl
 
-  const routes = ['', 'about', 'research', 'projects', 'achievements', 'contact'].map((route) => ({
+  const routes = ['', 'about', 'research', 'projects', 'experience', 'contact'].map((route) => ({
     url: `${siteUrl}/${route}`,
     lastModified: new Date().toISOString().split('T')[0],
   }))
